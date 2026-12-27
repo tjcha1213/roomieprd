@@ -22,11 +22,10 @@ Demo applicants are stored locally with AsyncStorage. The prototype performs no 
 
 ## Expo Build
 
-The app config preserves the linked project identity (`@bahay-trust/bahay-trust`). The prior internal build URL no longer has a downloadable artifact. Before the next cloud build, authenticate with the owning Expo account and run:
+The app is configured as `@tjcha1213/bahay-trust`. The prior internal build URL under `@bahay-trust` no longer has a downloadable artifact. To create a new cloud build, run:
 
 ```bash
-npx eas-cli@latest init
-npx eas-cli@latest build --profile preview --platform android
+npx eas-cli@latest build --profile preview --platform ios
 ```
 
-The first command writes the existing Expo project ID into `app.json`; do not create a second Expo project with the same slug.
+Internal iOS distribution requires interactive Apple signing, typically a paid Apple Developer account, and a registered test device. Use `--platform android` for an Android APK.
