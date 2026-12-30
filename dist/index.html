@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Roomie product requirements document for the product, design, and engineering teams, grounded in BahayTrust research and the tested Roomie MVPs." />
+    <meta name="description" content="Roomie product requirements document for verified Manila microhousing, SEA labor-migrant accommodation, and a future regulated remittance layer." />
     <meta name="theme-color" content="#0b2d3d" />
     <title>Roomie Manila | Product Requirements Document</title>
     <link rel="stylesheet" href="./styles.css" />
@@ -28,6 +28,7 @@
         <p class="toc-label">Document contents</p>
         <a href="#cover"><span>00</span>Cover</a>
         <a href="#summary"><span>01</span>Executive summary</a>
+        <a href="#platform-thesis"><span>01A</span>Three-service platform thesis</a>
         <a href="#research"><span>02</span>Validated build direction</a>
         <a href="#definition"><span>03</span>Product definition</a>
         <a href="#tenant-mvps"><span>04</span>Tenant MVPs</a>
@@ -53,7 +54,7 @@
             <p class="kicker">Product Requirements Document</p>
             <h1>Full-stack product<br />requirements</h1>
             <p class="cover-subtitle">The implementation reference for a trusted Metro Manila rental platform, grounded in BahayTrust research and the tested Roomie tenant and host prototypes.</p>
-            <div class="cover-statement">Make Metro Manila's fragmented rental market structured, transparent, and trustworthy - so a renter can confidently contact a host and schedule a viewing.</div>
+            <div class="cover-statement">Start with trusted Metro Manila microhousing, extend the network to SEA labor migrants, and build toward compliant remittance transfers.</div>
           </div>
           <table class="meta-table">
             <tbody>
@@ -102,6 +103,49 @@
           <p>The current MVPs are interactive React front-end prototypes with mock state and data. They validate interaction patterns; they do not yet prove production authentication, verification, moderation, payments, persistence, privacy controls, or marketplace operations.</p>
           <div class="note"><b>Document rule.</b> This web PRD is the current source of truth for implementation decisions. Prototype screens are evidence and interaction references, not production specifications when they conflict with this document.</div>
           <footer class="page-footer"><span>November 2026</span><span>Page 2</span></footer>
+        </article>
+
+        <article class="paper" id="platform-thesis">
+          <header class="page-header"><span>ROOMIE MANILA - PRODUCT REQUIREMENTS</span><span>PLATFORM STRATEGY</span></header>
+          <div class="section-marker">STRATEGY 01A</div>
+          <h2>Three-service platform thesis</h2>
+          <p class="section-deck">Roomie is designed as a connected regional platform: start with trusted microhousing in Metro Manila, extend the same trust layer to Southeast Asian labor migrants, and eventually support the remittance flows that connect workers, households, and host communities.</p>
+          <div class="callout"><strong>Sequencing principle.</strong> Build trust and housing density first. Use the verified housing network and migrant relationships as the distribution layer for a compliant remittance product.</div>
+
+          <div class="three-column-table">
+            <section><b>01 · Manila microhousing</b><p>A verified, affordable rental marketplace for low-income workers, commuters, and university students who need flexible rooms, dormitories, and shared housing.</p></section>
+            <section><b>02 · SEA labor migrants</b><p>A trusted accommodation network for Filipino and other Southeast Asian workers before departure and in host communities across Asia and the Middle East.</p></section>
+            <section><b>03 · Remittance transfers</b><p>A transaction layer that connects cross-border transfers to the housing and household needs already present in the Roomie network.</p></section>
+          </div>
+
+          <h3>01 · Microhousing platform for Metro Manila</h3>
+          <p>Metro Manila combines extreme population density, a large commuter population, and a student market that cannot always afford an entire unit. Renters currently navigate fragmented Facebook Marketplace groups, SuzyRent/DormyPH, and dated buy-and-sell sites. These channels show demand, but they also expose users to fraudulent listings, impersonation, stale inventory, inconsistent pricing, and weak communication workflows.</p>
+          <p>Working demand signals include Facebook rental groups with approximately 90,000–100,000 members, documented scam losses and renter concerns, and the presence of established competitors. Buy-and-sell sites provide an additional supply signal, but their higher-ticket transactions tend to turn over more slowly and often suffer from outdated UX and stale listings. These figures are planning inputs and require validation before external fundraising or partner materials.</p>
+
+          <h3>Manila product promise</h3>
+          <ul class="document-list">
+            <li><b>Verified people and properties:</b> tiered eKYC and listing evidence, with consent-based integrations such as GCash, Maya, and—subject to access and legal review—PhilSys public data.</li>
+            <li><b>One searchable housing layer:</b> a map, pins, filters, listing details, current photos, occupancy, total costs, lease terms, neighborhood context, and a direct chat path.</li>
+            <li><b>Host-side operating tools:</b> listing creation and editing, inquiry management, viewing status, and business-intelligence dashboards that show demand, conversion, and inventory quality.</li>
+          </ul>
+          <p class="note"><b>Go-to-market implication.</b> August 2026 MVP testing indicates that listing volume and quality matter more than visual polish alone. The first traction strategy should therefore prioritize property managers and owners with meaningful portfolios, make onboarding simple, and use verified supply as the proof point for recruiting additional hosts.</p>
+
+          <h3>02 · Microhousing for SEA labor migrants</h3>
+          <p>The Philippines' Overseas Filipino Worker (OFW) system creates a second, related housing problem. Government and labor institutions help workers find overseas employment, but workers and their families still lack a dependable way to screen and consolidate safe, affordable accommodation—shared housing, dormitories, and rooms—before departure and after arrival. Remittances represent roughly 9–10% of Philippine GDP, making the worker and household network economically significant.</p>
+          <p>Roomie can extend the Manila trust model into host communities in South Korea, Japan, Hong Kong, the Middle East, and other destinations. The same platform would give migrants a consolidated, verified space to find accommodation and give local property owners and managers a structured channel to serve them. The expansion should be market-by-market, with local country managers, language support, legal review, and host-community partnerships.</p>
+
+          <h3>03 · Remittance transaction layer</h3>
+          <p>Once Roomie has a trusted housing network and an identifiable migrant user base, remittances become a natural adjacent service. The initial approach should compare a partnership with an existing regulated provider such as Wise or SentBe against an in-house transaction module. A partner-led launch is the safer default; an internal rail can be explored only after licensing, compliance, safeguarding, and corridor economics are understood.</p>
+          <p>The team’s country managers in Japan, South Korea, and the Philippines, together with experience in financial derivatives, software development, Naver Pay, Google, and venture capital, provide useful regional and technical networks. Those capabilities do not remove the need for legal and regulatory diligence. Cross-border money movement must be designed with licensed partners, KYC/AML controls, sanctions screening, consumer disclosures, reconciliation, data minimization, and an explicit operating model reviewed by the legal team.</p>
+
+          <h3>Regional operating thesis</h3>
+          <ol class="document-list">
+            <li><b>Prove Manila density:</b> onboard trustworthy supply, win renter trust, and demonstrate repeatable listing and viewing activity.</li>
+            <li><b>Expand through migrant corridors:</b> use country managers and partner networks to build verified accommodation inventory in selected host communities.</li>
+            <li><b>Add regulated transactions:</b> begin with a licensed remittance partner and measure transfer demand before considering deeper proprietary infrastructure.</li>
+          </ol>
+          <div class="note"><b>Strategic outcome.</b> The combined platform supports safer migration and greater freedom of mobility across Southeast Asia and Asia by connecting people to verified places to live and compliant ways to move money. Housing, migrant services, and remittances should remain separate bounded modules with shared identity, consent, trust, and audit infrastructure.</div>
+          <footer class="page-footer"><span>Three-service platform strategy</span><span>Strategy insert</span></footer>
         </article>
 
         <article class="paper" id="research">
